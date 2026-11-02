@@ -21,6 +21,7 @@ order: 4
 * **비즈니스 도메인 이해**: 판매, 생산, 자재소요, 비용, 인력 계획 등 현업의 핵심 사업계획 프로세스를 폭넓게 이해하고 있습니다.
 * **SAP Cloud & Fiori**: SAP RAP 및 Fiori 기반의 End-to-End 개발을 수행하며, CDS View 설계, OData 서비스 구축 및 Fiori 반응형 웹 UI/UX 구현 역량을 보유하고 있습니다.
 * **웹 설계 & 자동화**: 7년간의 Java 기반 웹 개발 실무 경험 및 SAP JCO/RFC 연동 역량을 갖추고 있으며, 비즈니스 요건에 맞춰 대용량 트래픽 최적화 및 연동 자동화를 이끌어 왔습니다.
+* **AI 에이전트 활용 개발**: 사내 AI혁신과제로 MCP 서버, 크롬 확장 프로그램, SAP 개발 도구를 직접 설계·제작하며 AI와 업무 시스템을 안전하게 연결하는 방법을 실무에 적용했습니다.
 * **도전과 성장**: 창업 경험을 통한 도전정신과 강력한 문제 해결 능력을 바탕으로, 고객의 요구에 맞춘 실질적인 결과물을 안정적이고 빠르게 구현합니다.
 
 ---
@@ -32,6 +33,9 @@ order: 4
 
 ### Web & Frontend Development
 `Java` `Spring Framework` `Spring Boot` `JSP` `JavaScript` `HTML5` `CSS3` `SAP UI5` `Fiori`
+
+### AI & Tooling
+`MCP (Model Context Protocol)` `Claude Code` `Node.js` `Chrome Extension (Manifest V3)` `Electron` `VS Code Extension`
 
 ### Database & Others
 `SQL` `Oracle` `REST API` `HTTPS` `Apache/Tomcat`
@@ -54,6 +58,15 @@ order: 4
       - 비즈니스 요구사항에 맞춘 SAP RAP 기반 CDS View 설계 및 OData 서비스 연동
       - 각 사업계획 데이터 정합성 검증 및 표준 ABAP Object 비즈니스 로직 개발
       - SAP UI5/Fiori 기반 사용자가 직접 데이터를 입력하고 조회할 수 있는 반응형 웹 UI 개발 및 사내 편의성 증대
+  * **사내 AI혁신과제: 업무 자동화 AI 도구 제작** (진행 중, ~ 2027.04.30)
+    * *기술 스택*: Node.js, MCP(Model Context Protocol), Chrome Extension(Manifest V3), Electron, VS Code Extension, Claude Code
+    * *제작 결과*:
+      - **SAP Harness**: SAP ADT 기반 개발과 로컬 데이터 탐색·지식·AI 분석을 제공하는 앱, VS Code 확장, CLI 제작
+      - **사내 그룹웨어 MCP 서버**: AI 도우미에서 메일, 게시판, 회의실 예약, 휴가 기안, 사원 검색을 사용할 수 있는 도구 40개 구현. 쓰기 동작은 미리보기와 1회용 확인 절차를 거치고, 계정 정보를 저장하지 않도록 설계
+      - **그룹웨어 알리미(크롬 확장 프로그램)**: 공지·메일 알림, 휴가 신청, 회의실 예약·취소, 사원 검색을 팝업 하나에서 처리. 회의실 조회 방식을 개선해 조회 속도를 크게 단축(방 단위 조회 약 1초)
+    * *업무 성과*:
+      - 가설을 세우고 읽기 전용 관찰로 검증하는 방식으로 원인을 좁혀, 모바일 조회 방식 도입 중 발생한 로그인 끊김 문제의 원인을 규명하고 해결
+      - 쓰기 안전장치(미리보기, 1회용 확인 키, 쓰기 후 서버 값 확인)를 설계하고, 결정 이유와 실측 근거를 개발 기록으로 문서화
 
 ---
 
