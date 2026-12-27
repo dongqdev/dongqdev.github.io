@@ -8,3 +8,15 @@ html[data-mode],html:root{--sidebar-bg:#092436;--sidebar-muted-color:#c4dce4;--s
 html[data-mode=dark]{--link-color:#54edce;--main-bg:#061927;--card-bg:#092436}
 @media(prefers-color-scheme:dark){html:not([data-mode]){--link-color:#54edce;--main-bg:#061927;--card-bg:#092436}}
 </style>
+<style>
+@media(max-width:849px){
+ #topbar-title:before{content:"";display:inline-block;vertical-align:middle;width:30px;height:30px;margin-right:8px;background:url(/assets/img/favicons/favicon.svg) center/contain no-repeat}
+ #topbar-wrapper{border-bottom:2px solid #26f2c2}
+}
+html[data-mode=light] #topbar-wrapper{background:#f7fbfa}
+html[data-mode=light] #topbar-title{color:#092436}
+@media(prefers-color-scheme:light){
+ html:not([data-mode]) #topbar-wrapper{background:#f7fbfa}
+ html:not([data-mode]) #topbar-title{color:#092436}
+}
+</style>
