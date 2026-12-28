@@ -59,7 +59,7 @@ webmaster_verifications:
 # Web Analytics Settings
 analytics:
   google:
-    id: G-SB25LQL46S
+    id: G-5R022TZZS8
   goatcounter:
     id: dongqdev # fill in your GoatCounter ID
   umami:
